@@ -38,9 +38,9 @@ from engine.quotation import (
     parse_pasted_quote,
 )
 from engine.rmb import amount_to_rmb_uppercase
+from scripts.rebuild_300dpi_assets import sample_design
 
 FIXTURES = ROOT / "fixtures"
-DESIGNS = FIXTURES / "designs"
 OUT_PDFS = ROOT / "outputs" / "pdfs"
 WEB_DIR = ROOT / "web"
 
@@ -269,7 +269,7 @@ def api_prepress_batch_generate() -> dict[str, Any]:
     specs = load_materials_csv(FIXTURES / "materials_spec.csv")
     results = []
     for s in specs:
-        dpath = DESIGNS / s.design_file
+        dpath = sample_design(s)
         gen = generate_print_pdf(dpath, s, OUT_PDFS)
         ver = verify_print_pdf(gen["output_path"], s)
         gen_clean = {**gen, "output_path": f"./outputs/pdfs/{Path(gen['output_path']).name}"}

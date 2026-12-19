@@ -64,3 +64,7 @@ python -m pip install -r requirements.txt pytest ruff
 ruff check .
 python -m pytest -q
 ```
+
+## 大幅印刷样稿
+
+M08 展架和 M10 签到墙的成品 PDF 可直接下载。首次批量出图时，程序会用仓库里的底图、字体和尺寸表在本地排版，补齐两张 310 DPI 设计稿。生成需要一些时间和约 400 MB 磁盘空间，再次出图会复用已生成的文件。

@@ -6,6 +6,8 @@ import copy
 import csv
 import json
 import sys
+from tempfile import TemporaryDirectory
+from threading import Lock
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -13,7 +15,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 Image.MAX_IMAGE_PIXELS = 500_000_000
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
+if __name__ == "__main__":
+    sys.path.insert(0, str(ROOT))
 
 from engine.prepress import MaterialSpec, generate_print_pdf, verify_print_pdf
 from engine.quotation import audit_quote, auto_fix_quote
@@ -46,6 +49,7 @@ def _load_pil_font(size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
         "/System/Library/Fonts/STHeiti Medium.ttc",
         "/System/Library/Fonts/Supplemental/Arial Unicode.ttf",
         "/System/Library/Fonts/PingFang.ttc",
+        str(FIXTURES / "fonts" / "MaShanZheng-Regular.ttf"),
     ):
         if Path(path).exists():
             try:
@@ -280,6 +284,43 @@ def ensure_9error_case() -> None:
     print(f"[#27] Updated errors_5x10.json: {len(cases)} cases (C01..C10 5-error + C11 exact {rep['error_count']}-error case)")
 
 
+PALETTES = [
+    ((246, 243, 236), (174, 78, 56), (34, 42, 53)),
+    ((242, 245, 242), (48, 102, 82), (28, 38, 43)),
+    ((248, 244, 238), (192, 128, 52), (40, 34, 30)),
+    ((241, 244, 249), (58, 92, 148), (24, 34, 52)),
+    ((247, 242, 244), (146, 68, 92), (38, 30, 36)),
+    ((244, 246, 240), (88, 118, 66), (30, 38, 28)),
+    ((246, 244, 240), (156, 86, 48), (34, 32, 30)),
+    ((240, 245, 247), (44, 114, 132), (24, 38, 44)),
+    ((247, 245, 241), (124, 96, 62), (34, 32, 28)),
+    ((242, 243, 246), (217, 180, 106), (22, 26, 36)),
+]
+
+_RENDER_LOCK = Lock()
+
+
+def sample_design(spec: MaterialSpec) -> Path:
+    """Return the shipped design or render an omitted large sample on first use."""
+    target = DESIGNS / spec.design_file
+    if target.is_file():
+        return target
+    catalog = {s.material_id: (s, p) for s, p in zip(build_materials_10_300dpi(), PALETTES, strict=True)}
+    if spec.material_id not in catalog or spec.design_file != catalog[spec.material_id][0].design_file:
+        raise FileNotFoundError(f"找不到设计稿 {spec.design_file}")
+    template, palette = catalog[spec.material_id]
+    if _find_nb3_artwork(spec.material_id) is None:
+        raise FileNotFoundError(f"缺少 {spec.material_id} 的示例底图")
+    with _RENDER_LOCK:
+        if not target.is_file():
+            DESIGNS.mkdir(parents=True, exist_ok=True)
+            with TemporaryDirectory(dir=DESIGNS) as tmp:
+                result = Path(tmp) / template.design_file
+                generate_design_png_or_jpg(template, result, palette)
+                result.replace(target)
+    return target
+
+
 def main() -> None:
     # Keep quotation fixtures separate from print jobs.
 
@@ -295,21 +336,8 @@ def main() -> None:
         for s in specs:
             writer.writerow([s.material_id, s.name, s.width_mm, s.height_mm, s.bleed_mm, s.material, s.craft, s.qty, s.color_mode, s.design_file, s.min_dpi])
 
-    palettes = [
-        ((246, 243, 236), (174, 78, 56), (34, 42, 53)),
-        ((242, 245, 242), (48, 102, 82), (28, 38, 43)),
-        ((248, 244, 238), (192, 128, 52), (40, 34, 30)),
-        ((241, 244, 249), (58, 92, 148), (24, 34, 52)),
-        ((247, 242, 244), (146, 68, 92), (38, 30, 36)),
-        ((244, 246, 240), (88, 118, 66), (30, 38, 28)),
-        ((246, 244, 240), (156, 86, 48), (34, 32, 30)),
-        ((240, 245, 247), (44, 114, 132), (24, 38, 44)),
-        ((247, 245, 241), (124, 96, 62), (34, 32, 28)),
-        ((242, 243, 246), (217, 180, 106), (22, 26, 36)),
-    ]
-
     manifest = []
-    for spec, pal in zip(specs, palettes):
+    for spec, pal in zip(specs, PALETTES, strict=True):
         dpath = DESIGNS / spec.design_file
         art_used = _find_nb3_artwork(spec.material_id)
         generate_design_png_or_jpg(spec, dpath, pal)

@@ -40,6 +40,7 @@ def ensure_cjk_font() -> str:
         ("STHeitiLight", "/System/Library/Fonts/STHeiti Light.ttc", 0),
         ("ArialUnicode", "/System/Library/Fonts/Supplemental/Arial Unicode.ttf", None),
         ("PingFangSC", "/System/Library/Fonts/PingFang.ttc", 0),
+        ("MaShanZheng", str(Path(__file__).resolve().parents[1] / "fixtures/fonts/MaShanZheng-Regular.ttf"), None),
     ]
     for font_name, path_str, sub_idx in candidates:
         p = Path(path_str)

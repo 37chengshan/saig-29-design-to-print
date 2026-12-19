@@ -22,3 +22,7 @@ htmlcov/
 !.env.example
 *.bak
 *.tmp
+
+# 本地还原的两张大幅印刷样稿
+/fixtures/designs/M08_design.png
+/fixtures/designs/M10_design.png
