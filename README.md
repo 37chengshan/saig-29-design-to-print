@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/icon.svg" width="64" alt=""></p>
 <h1 align="center">设计稿一键出印刷文件</h1>
 
-[在线体验](https://print.citygenius.top/?tab=prepress) · [数命平台总站](https://hub.citygenius.top/) · [一页说明](docs/一页说明.md)
+[在线体验](https://print.citygenius.top/?tab=prepress) · [数命平台总站](https://hub.citygenius.top/) · [演示视频](https://c.wss.ink/f/mrd20r52q6l) · [架构图](docs/architecture.png) · [一页说明](docs/一页说明.md)
 
 设计师把图稿和物料规格配对，按编号生成可交给印厂的 PDF。
 
@@ -12,6 +12,10 @@
 2. 印刷文件。按成品尺寸排版，镜像延展出血，绘制裁切线并标注材质。10 份样例的出血为 3 至 10 毫米，嵌入图像的有效分辨率均不低于 300 DPI。
 
 3. 编号与交付。文件名包含物料编号、名称、成品尺寸、出血、材质和数量。可按编号下载单份文件，也可整批导出。
+
+## 多人同时访问
+
+单件出图使用独立的临时目录，可同时操作。批量样例共用输出目录，同名文件会被覆盖；如需重新生成整批样例，请由一人操作，其余人等生成完成后再下载。
 
 ## 交付内容
 
