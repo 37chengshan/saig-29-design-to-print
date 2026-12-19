@@ -302,15 +302,16 @@ document.querySelectorAll("[data-goto-tab]").forEach((btn) => {
 });
 
 const auditOnly=location.port==='4197'||location.hostname==='audit.citygenius.top';
-const separate=auditOnly||location.port==='4194'||location.hostname==='print.citygenius.top';
-const peer=location.port?location.protocol+'//'+location.hostname+':'+(auditOnly?'4194':'4197'):(location.protocol+'//'+(auditOnly?'print':'audit')+'.citygenius.top');
+// The public print site serves both tools. Only local split servers need a port change.
+const separate=location.port==='4197'||location.port==='4194';
 const initialTab = urlParams.get('tab') || (auditOnly?'quote':window.location.hash==='#prepress'?'prepress':'overview');
 if(separate){
+  const peer=location.protocol+'//'+location.hostname+':'+(auditOnly?'4194':'4197');
   const cross=tab=>auditOnly?tab==='prepress':tab==='quote';
   if(cross(initialTab))location.replace(peer+'/?tab='+initialTab);
   document.addEventListener('click',e=>{const b=e.target.closest('[data-tab],[data-goto-tab]');const tab=b?.dataset.tab||b?.dataset.gotoTab;if(cross(tab)){e.stopImmediatePropagation();e.preventDefault();location.assign(peer+'/?tab='+tab)}},true);
-  if(auditOnly)document.title='蜂鸟创意 · 订单报价审查';
 }
+if(auditOnly)document.title='蜂鸟创意 · 订单报价审查';
 switchTab(initialTab);
 
 // ==================== 通用分页渲染器 ====================
