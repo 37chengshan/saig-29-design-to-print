@@ -1,0 +1,112 @@
+[
+  {
+    "point_id": "P01",
+    "zone": "主舞台区",
+    "name": "主舞台背景板",
+    "material_code": "MAT-01",
+    "material": "桁架+黑底加厚喷绘布",
+    "width_m": 6.0,
+    "height_m": 3.0,
+    "unit": "㎡",
+    "qty": 1
+  },
+  {
+    "point_id": "P02",
+    "zone": "签到入口",
+    "name": "嘉宾签到墙",
+    "material_code": "MAT-01",
+    "material": "桁架+黑底加厚喷绘布",
+    "width_m": 3.0,
+    "height_m": 2.0,
+    "unit": "㎡",
+    "qty": 1
+  },
+  {
+    "point_id": "P03",
+    "zone": "迎宾通道",
+    "name": "活动导视展板",
+    "material_code": "MAT-02",
+    "material": "5mm高密KT板UV直喷+包边",
+    "width_m": 0.6,
+    "height_m": 0.9,
+    "unit": "㎡",
+    "qty": 6
+  },
+  {
+    "point_id": "P04",
+    "zone": "打卡互动区",
+    "name": "立体异形拍照框",
+    "material_code": "MAT-03",
+    "material": "8mm雪弗板精雕异形",
+    "width_m": 1.2,
+    "height_m": 2.0,
+    "unit": "㎡",
+    "qty": 2
+  },
+  {
+    "point_id": "P05",
+    "zone": "会场走廊",
+    "name": "议程易拉宝",
+    "material_code": "MAT-04",
+    "material": "加厚铝合金易拉宝(80×200cm)",
+    "width_m": 0.8,
+    "height_m": 2.0,
+    "unit": "套",
+    "qty": 4
+  },
+  {
+    "point_id": "P06",
+    "zone": "外场入口",
+    "name": "外场门型展架",
+    "material_code": "MAT-05",
+    "material": "注水门型展架+PVC画面(80×180cm)",
+    "width_m": 0.8,
+    "height_m": 1.8,
+    "unit": "套",
+    "qty": 2
+  },
+  {
+    "point_id": "P07",
+    "zone": "外场广场",
+    "name": "户外迎宾道旗",
+    "material_code": "MAT-06",
+    "material": "双面旗帜布道旗+碳纤杆",
+    "width_m": 0.6,
+    "height_m": 1.5,
+    "unit": "套",
+    "qty": 8
+  },
+  {
+    "point_id": "P08",
+    "zone": "动线地面",
+    "name": "动线引导地贴",
+    "material_code": "MAT-07",
+    "material": "防滑磨砂地贴覆冷裱膜",
+    "width_m": 0.5,
+    "height_m": 0.5,
+    "unit": "㎡",
+    "qty": 20
+  },
+  {
+    "point_id": "P09",
+    "zone": "导师评审席",
+    "name": "导师席三折台卡",
+    "material_code": "MAT-08",
+    "material": "300g白卡纸覆哑膜台卡",
+    "width_m": 0.2,
+    "height_m": 0.1,
+    "unit": "件",
+    "qty": 30
+  },
+  {
+    "point_id": "P10",
+    "zone": "主舞台前",
+    "name": "展台木质围挡",
+    "material_code": "MAT-12",
+    "material": "木质拉网展台围挡包边",
+    "width_m": 4.5,
+    "height_m": 1.0,
+    "unit": "延米",
+    "qty": 2
+  }
+]

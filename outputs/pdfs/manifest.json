@@ -1,0 +1,742 @@
+[
+  {
+    "generated": {
+      "material_id": "M01",
+      "name": "导师席三折台卡",
+      "output_filename": "M01_导师席三折台卡_200x100mm_出血3mm_300g白卡纸覆哑膜_30件.pdf",
+      "output_path": "outputs/pdfs/M01_导师席三折台卡_200x100mm_出血3mm_300g白卡纸覆哑膜_30件.pdf",
+      "file_size_kb": 945.3,
+      "spec": {
+        "material_id": "M01",
+        "name": "导师席三折台卡",
+        "width_mm": 200,
+        "height_mm": 100,
+        "bleed_mm": 3,
+        "material": "300g白卡纸覆哑膜",
+        "craft": "模切压痕",
+        "qty": 30,
+        "color_mode": "CMYK",
+        "design_file": "M01_design.png",
+        "min_dpi": 300
+      },
+      "scale": 1.0,
+      "trim_mm": [
+        200.0,
+        100.0
+      ],
+      "bleed_mm": [
+        206.0,
+        106.0
+      ],
+      "media_mm": [
+        234.0,
+        144.0
+      ],
+      "image_px": [
+        2441,
+        1220
+      ],
+      "effective_dpi": 309.9,
+      "required_dpi": 300.0,
+      "dpi_status": "PASS"
+    },
+    "verified": {
+      "material_id": "M01",
+      "filename": "M01_导师席三折台卡_200x100mm_出血3mm_300g白卡纸覆哑膜_30件.pdf",
+      "trim_mm": [
+        200.0,
+        100.0
+      ],
+      "expected_trim_mm": [
+        200.0,
+        100.0
+      ],
+      "bleed_mm": [
+        206.0,
+        106.0
+      ],
+      "expected_bleed_mm": [
+        206.0,
+        106.0
+      ],
+      "media_mm": [
+        234.0,
+        144.0
+      ],
+      "trim_ok": true,
+      "bleed_ok": true,
+      "filename_ok": true,
+      "annotation_ok": true,
+      "embedded_dpi": 310.1,
+      "required_dpi": 300.0,
+      "dpi_ok": true,
+      "all_passed": true
+    }
+  },
+  {
+    "generated": {
+      "material_id": "M02",
+      "name": "活动嘉宾邀请函",
+      "output_filename": "M02_活动嘉宾邀请函_210x148mm_出血3mm_250g艺术特种纸_120件.pdf",
+      "output_path": "outputs/pdfs/M02_活动嘉宾邀请函_210x148mm_出血3mm_250g艺术特种纸_120件.pdf",
+      "file_size_kb": 1878.1,
+      "spec": {
+        "material_id": "M02",
+        "name": "活动嘉宾邀请函",
+        "width_mm": 210,
+        "height_mm": 148,
+        "bleed_mm": 3,
+        "material": "250g艺术特种纸",
+        "craft": "烫哑金+对折",
+        "qty": 120,
+        "color_mode": "CMYK",
+        "design_file": "M02_design.png",
+        "min_dpi": 300
+      },
+      "scale": 1.0,
+      "trim_mm": [
+        210.0,
+        148.0
+      ],
+      "bleed_mm": [
+        216.0,
+        154.0
+      ],
+      "media_mm": [
+        244.0,
+        192.0
+      ],
+      "image_px": [
+        2563,
+        1806
+      ],
+      "effective_dpi": 309.9,
+      "required_dpi": 300.0,
+      "dpi_status": "PASS"
+    },
+    "verified": {
+      "material_id": "M02",
+      "filename": "M02_活动嘉宾邀请函_210x148mm_出血3mm_250g艺术特种纸_120件.pdf",
+      "trim_mm": [
+        210.0,
+        148.0
+      ],
+      "expected_trim_mm": [
+        210.0,
+        148.0
+      ],
+      "bleed_mm": [
+        216.0,
+        154.0
+      ],
+      "expected_bleed_mm": [
+        216.0,
+        154.0
+      ],
+      "media_mm": [
+        244.0,
+        192.0
+      ],
+      "trim_ok": true,
+      "bleed_ok": true,
+      "filename_ok": true,
+      "annotation_ok": true,
+      "embedded_dpi": 310.1,
+      "required_dpi": 300.0,
+      "dpi_ok": true,
+      "all_passed": true
+    }
+  },
+  {
+    "generated": {
+      "material_id": "M03",
+      "name": "互动打卡手举牌",
+      "output_filename": "M03_互动打卡手举牌_400x300mm_出血5mm_5mm雪弗板UV直喷_12件.pdf",
+      "output_path": "outputs/pdfs/M03_互动打卡手举牌_400x300mm_出血5mm_5mm雪弗板UV直喷_12件.pdf",
+      "file_size_kb": 2037.4,
+      "spec": {
+        "material_id": "M03",
+        "name": "互动打卡手举牌",
+        "width_mm": 400,
+        "height_mm": 300,
+        "bleed_mm": 5,
+        "material": "5mm雪弗板UV直喷",
+        "craft": "异形裁切+圆角",
+        "qty": 12,
+        "color_mode": "CMYK",
+        "design_file": "M03_design.png",
+        "min_dpi": 300
+      },
+      "scale": 1.0,
+      "trim_mm": [
+        400.0,
+        300.0
+      ],
+      "bleed_mm": [
+        410.0,
+        310.0
+      ],
+      "media_mm": [
+        442.0,
+        348.0
+      ],
+      "image_px": [
+        4882,
+        3661
+      ],
+      "effective_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_status": "PASS"
+    },
+    "verified": {
+      "material_id": "M03",
+      "filename": "M03_互动打卡手举牌_400x300mm_出血5mm_5mm雪弗板UV直喷_12件.pdf",
+      "trim_mm": [
+        400.0,
+        300.0
+      ],
+      "expected_trim_mm": [
+        400.0,
+        300.0
+      ],
+      "bleed_mm": [
+        410.0,
+        310.0
+      ],
+      "expected_bleed_mm": [
+        410.0,
+        310.0
+      ],
+      "media_mm": [
+        442.0,
+        348.0
+      ],
+      "trim_ok": true,
+      "bleed_ok": true,
+      "filename_ok": true,
+      "annotation_ok": true,
+      "embedded_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_ok": true,
+      "all_passed": true
+    }
+  },
+  {
+    "generated": {
+      "material_id": "M04",
+      "name": "街区活动A2海报",
+      "output_filename": "M04_街区活动A2海报_420x594mm_出血3mm_200g铜版纸覆哑膜_20件.pdf",
+      "output_path": "outputs/pdfs/M04_街区活动A2海报_420x594mm_出血3mm_200g铜版纸覆哑膜_20件.pdf",
+      "file_size_kb": 6053.0,
+      "spec": {
+        "material_id": "M04",
+        "name": "街区活动A2海报",
+        "width_mm": 420,
+        "height_mm": 594,
+        "bleed_mm": 3,
+        "material": "200g铜版纸覆哑膜",
+        "craft": "四边精裁",
+        "qty": 20,
+        "color_mode": "CMYK",
+        "design_file": "M04_design.png",
+        "min_dpi": 300
+      },
+      "scale": 1.0,
+      "trim_mm": [
+        420.0,
+        594.0
+      ],
+      "bleed_mm": [
+        426.0,
+        600.0
+      ],
+      "media_mm": [
+        459.6,
+        659.4
+      ],
+      "image_px": [
+        5126,
+        7250
+      ],
+      "effective_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_status": "PASS"
+    },
+    "verified": {
+      "material_id": "M04",
+      "filename": "M04_街区活动A2海报_420x594mm_出血3mm_200g铜版纸覆哑膜_20件.pdf",
+      "trim_mm": [
+        420.0,
+        594.0
+      ],
+      "expected_trim_mm": [
+        420.0,
+        594.0
+      ],
+      "bleed_mm": [
+        426.0,
+        600.0
+      ],
+      "expected_bleed_mm": [
+        426.0,
+        600.0
+      ],
+      "media_mm": [
+        459.6,
+        659.4
+      ],
+      "trim_ok": true,
+      "bleed_ok": true,
+      "filename_ok": true,
+      "annotation_ok": true,
+      "embedded_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_ok": true,
+      "all_passed": true
+    }
+  },
+  {
+    "generated": {
+      "material_id": "M05",
+      "name": "动线指引防滑地贴",
+      "output_filename": "M05_动线指引防滑地贴_500x500mm_出血5mm_防滑磨砂PVC地贴_20件.pdf",
+      "output_path": "outputs/pdfs/M05_动线指引防滑地贴_500x500mm_出血5mm_防滑磨砂PVC地贴_20件.pdf",
+      "file_size_kb": 3801.2,
+      "spec": {
+        "material_id": "M05",
+        "name": "动线指引防滑地贴",
+        "width_mm": 500,
+        "height_mm": 500,
+        "bleed_mm": 5,
+        "material": "防滑磨砂PVC地贴",
+        "craft": "覆加厚防滑冷裱膜",
+        "qty": 20,
+        "color_mode": "CMYK",
+        "design_file": "M05_design.png",
+        "min_dpi": 300
+      },
+      "scale": 1.0,
+      "trim_mm": [
+        500.0,
+        500.0
+      ],
+      "bleed_mm": [
+        510.0,
+        510.0
+      ],
+      "media_mm": [
+        550.0,
+        560.0
+      ],
+      "image_px": [
+        6102,
+        6102
+      ],
+      "effective_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_status": "PASS"
+    },
+    "verified": {
+      "material_id": "M05",
+      "filename": "M05_动线指引防滑地贴_500x500mm_出血5mm_防滑磨砂PVC地贴_20件.pdf",
+      "trim_mm": [
+        500.0,
+        500.0
+      ],
+      "expected_trim_mm": [
+        500.0,
+        500.0
+      ],
+      "bleed_mm": [
+        510.0,
+        510.0
+      ],
+      "expected_bleed_mm": [
+        510.0,
+        510.0
+      ],
+      "media_mm": [
+        550.0,
+        560.0
+      ],
+      "trim_ok": true,
+      "bleed_ok": true,
+      "filename_ok": true,
+      "annotation_ok": true,
+      "embedded_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_ok": true,
+      "all_passed": true
+    }
+  },
+  {
+    "generated": {
+      "material_id": "M06",
+      "name": "迎宾区导视KT板",
+      "output_filename": "M06_迎宾区导视KT板_600x900mm_出血5mm_5mm高密KT板_6件.pdf",
+      "output_path": "outputs/pdfs/M06_迎宾区导视KT板_600x900mm_出血5mm_5mm高密KT板_6件.pdf",
+      "file_size_kb": 7219.9,
+      "spec": {
+        "material_id": "M06",
+        "name": "迎宾区导视KT板",
+        "width_mm": 600,
+        "height_mm": 900,
+        "bleed_mm": 5,
+        "material": "5mm高密KT板",
+        "craft": "高清写真+铝合金包边",
+        "qty": 6,
+        "color_mode": "CMYK",
+        "design_file": "M06_design.png",
+        "min_dpi": 300
+      },
+      "scale": 1.0,
+      "trim_mm": [
+        600.0,
+        900.0
+      ],
+      "bleed_mm": [
+        610.0,
+        910.0
+      ],
+      "media_mm": [
+        658.0,
+        978.0
+      ],
+      "image_px": [
+        7323,
+        10984
+      ],
+      "effective_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_status": "PASS"
+    },
+    "verified": {
+      "material_id": "M06",
+      "filename": "M06_迎宾区导视KT板_600x900mm_出血5mm_5mm高密KT板_6件.pdf",
+      "trim_mm": [
+        600.0,
+        900.0
+      ],
+      "expected_trim_mm": [
+        600.0,
+        900.0
+      ],
+      "bleed_mm": [
+        610.0,
+        910.0
+      ],
+      "expected_bleed_mm": [
+        610.0,
+        910.0
+      ],
+      "media_mm": [
+        658.0,
+        978.0
+      ],
+      "trim_ok": true,
+      "bleed_ok": true,
+      "filename_ok": true,
+      "annotation_ok": true,
+      "embedded_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_ok": true,
+      "all_passed": true
+    }
+  },
+  {
+    "generated": {
+      "material_id": "M07",
+      "name": "户外迎宾双面道旗",
+      "output_filename": "M07_户外迎宾双面道旗_600x1200mm_出血8mm_双面加密旗帜布_8件.pdf",
+      "output_path": "outputs/pdfs/M07_户外迎宾双面道旗_600x1200mm_出血8mm_双面加密旗帜布_8件.pdf",
+      "file_size_kb": 8748.7,
+      "spec": {
+        "material_id": "M07",
+        "name": "户外迎宾双面道旗",
+        "width_mm": 600,
+        "height_mm": 1200,
+        "bleed_mm": 8,
+        "material": "双面加密旗帜布",
+        "craft": "热升华+穿杆筒缝边",
+        "qty": 8,
+        "color_mode": "CMYK",
+        "design_file": "M07_design.png",
+        "min_dpi": 300
+      },
+      "scale": 1.0,
+      "trim_mm": [
+        600.0,
+        1200.0
+      ],
+      "bleed_mm": [
+        616.0,
+        1216.0
+      ],
+      "media_mm": [
+        664.0,
+        1284.0
+      ],
+      "image_px": [
+        7323,
+        14646
+      ],
+      "effective_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_status": "PASS"
+    },
+    "verified": {
+      "material_id": "M07",
+      "filename": "M07_户外迎宾双面道旗_600x1200mm_出血8mm_双面加密旗帜布_8件.pdf",
+      "trim_mm": [
+        600.0,
+        1200.0
+      ],
+      "expected_trim_mm": [
+        600.0,
+        1200.0
+      ],
+      "bleed_mm": [
+        616.0,
+        1216.0
+      ],
+      "expected_bleed_mm": [
+        616.0,
+        1216.0
+      ],
+      "media_mm": [
+        664.0,
+        1284.0
+      ],
+      "trim_ok": true,
+      "bleed_ok": true,
+      "filename_ok": true,
+      "annotation_ok": true,
+      "embedded_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_ok": true,
+      "all_passed": true
+    }
+  },
+  {
+    "generated": {
+      "material_id": "M08",
+      "name": "外场注水门型展架",
+      "output_filename": "M08_外场注水门型展架_800x1600mm_出血8mm_加厚PVC展架画面_2件.pdf",
+      "output_path": "outputs/pdfs/M08_外场注水门型展架_800x1600mm_出血8mm_加厚PVC展架画面_2件.pdf",
+      "file_size_kb": 28623.0,
+      "spec": {
+        "material_id": "M08",
+        "name": "外场注水门型展架",
+        "width_mm": 800,
+        "height_mm": 1600,
+        "bleed_mm": 8,
+        "material": "加厚PVC展架画面",
+        "craft": "四角打金属扣眼",
+        "qty": 2,
+        "color_mode": "CMYK",
+        "design_file": "M08_design.png",
+        "min_dpi": 300
+      },
+      "scale": 1.0,
+      "trim_mm": [
+        800.0,
+        1600.0
+      ],
+      "bleed_mm": [
+        816.0,
+        1616.0
+      ],
+      "media_mm": [
+        872.0,
+        1684.0
+      ],
+      "image_px": [
+        9764,
+        19528
+      ],
+      "effective_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_status": "PASS"
+    },
+    "verified": {
+      "material_id": "M08",
+      "filename": "M08_外场注水门型展架_800x1600mm_出血8mm_加厚PVC展架画面_2件.pdf",
+      "trim_mm": [
+        800.0,
+        1600.0
+      ],
+      "expected_trim_mm": [
+        800.0,
+        1600.0
+      ],
+      "bleed_mm": [
+        816.0,
+        1616.0
+      ],
+      "expected_bleed_mm": [
+        816.0,
+        1616.0
+      ],
+      "media_mm": [
+        872.0,
+        1684.0
+      ],
+      "trim_ok": true,
+      "bleed_ok": true,
+      "filename_ok": true,
+      "annotation_ok": true,
+      "embedded_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_ok": true,
+      "all_passed": true
+    }
+  },
+  {
+    "generated": {
+      "material_id": "M09",
+      "name": "会场议程易拉宝",
+      "output_filename": "M09_会场议程易拉宝_800x1800mm_出血8mm_哑面PP合成纸_4件.pdf",
+      "output_path": "outputs/pdfs/M09_会场议程易拉宝_800x1800mm_出血8mm_哑面PP合成纸_4件.pdf",
+      "file_size_kb": 11643.2,
+      "spec": {
+        "material_id": "M09",
+        "name": "会场议程易拉宝",
+        "width_mm": 800,
+        "height_mm": 1800,
+        "bleed_mm": 8,
+        "material": "哑面PP合成纸",
+        "craft": "覆哑膜+装铝合金底座",
+        "qty": 4,
+        "color_mode": "CMYK",
+        "design_file": "M09_design.png",
+        "min_dpi": 300
+      },
+      "scale": 1.0,
+      "trim_mm": [
+        800.0,
+        1800.0
+      ],
+      "bleed_mm": [
+        816.0,
+        1816.0
+      ],
+      "media_mm": [
+        872.0,
+        1884.0
+      ],
+      "image_px": [
+        9764,
+        21969
+      ],
+      "effective_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_status": "PASS"
+    },
+    "verified": {
+      "material_id": "M09",
+      "filename": "M09_会场议程易拉宝_800x1800mm_出血8mm_哑面PP合成纸_4件.pdf",
+      "trim_mm": [
+        800.0,
+        1800.0
+      ],
+      "expected_trim_mm": [
+        800.0,
+        1800.0
+      ],
+      "bleed_mm": [
+        816.0,
+        1816.0
+      ],
+      "expected_bleed_mm": [
+        816.0,
+        1816.0
+      ],
+      "media_mm": [
+        872.0,
+        1884.0
+      ],
+      "trim_ok": true,
+      "bleed_ok": true,
+      "filename_ok": true,
+      "annotation_ok": true,
+      "embedded_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_ok": true,
+      "all_passed": true
+    }
+  },
+  {
+    "generated": {
+      "material_id": "M10",
+      "name": "主会场嘉宾签到墙",
+      "output_filename": "M10_主会场嘉宾签到墙_1600x900mm_出血10mm_黑底加厚无网喷绘布_1件.pdf",
+      "output_path": "outputs/pdfs/M10_主会场嘉宾签到墙_1600x900mm_出血10mm_黑底加厚无网喷绘布_1件.pdf",
+      "file_size_kb": 25682.6,
+      "spec": {
+        "material_id": "M10",
+        "name": "主会场嘉宾签到墙",
+        "width_mm": 1600,
+        "height_mm": 900,
+        "bleed_mm": 10,
+        "material": "黑底加厚无网喷绘布",
+        "craft": "四周折边打扣眼",
+        "qty": 1,
+        "color_mode": "CMYK",
+        "design_file": "M10_design.png",
+        "min_dpi": 300
+      },
+      "scale": 1.0,
+      "trim_mm": [
+        1600.0,
+        900.0
+      ],
+      "bleed_mm": [
+        1620.0,
+        920.0
+      ],
+      "media_mm": [
+        1676.0,
+        988.0
+      ],
+      "image_px": [
+        19528,
+        10984
+      ],
+      "effective_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_status": "PASS"
+    },
+    "verified": {
+      "material_id": "M10",
+      "filename": "M10_主会场嘉宾签到墙_1600x900mm_出血10mm_黑底加厚无网喷绘布_1件.pdf",
+      "trim_mm": [
+        1600.0,
+        900.0
+      ],
+      "expected_trim_mm": [
+        1600.0,
+        900.0
+      ],
+      "bleed_mm": [
+        1620.0,
+        920.0
+      ],
+      "expected_bleed_mm": [
+        1620.0,
+        920.0
+      ],
+      "media_mm": [
+        1676.0,
+        988.0
+      ],
+      "trim_ok": true,
+      "bleed_ok": true,
+      "filename_ok": true,
+      "annotation_ok": true,
+      "embedded_dpi": 310.0,
+      "required_dpi": 300.0,
+      "dpi_ok": true,
+      "all_passed": true
+    }
+  }
+]

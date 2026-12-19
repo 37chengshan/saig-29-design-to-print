@@ -1,0 +1,11 @@
+﻿material_id,name,width_mm,height_mm,bleed_mm,material,craft,qty,color_mode,design_file,min_dpi
+M01,导师席三折台卡,200,100,3,300g白卡纸覆哑膜,模切压痕,30,CMYK,M01_design.png,300
+M02,活动嘉宾邀请函,210,148,3,250g艺术特种纸,烫哑金+对折,120,CMYK,M02_design.png,300
+M03,互动打卡手举牌,400,300,5,5mm雪弗板UV直喷,异形裁切+圆角,12,CMYK,M03_design.png,300
+M04,街区活动A2海报,420,594,3,200g铜版纸覆哑膜,四边精裁,20,CMYK,M04_design.png,300
+M05,动线指引防滑地贴,500,500,5,防滑磨砂PVC地贴,覆加厚防滑冷裱膜,20,CMYK,M05_design.png,300
+M06,迎宾区导视KT板,600,900,5,5mm高密KT板,高清写真+铝合金包边,6,CMYK,M06_design.png,300
+M07,户外迎宾双面道旗,600,1200,8,双面加密旗帜布,热升华+穿杆筒缝边,8,CMYK,M07_design.png,300
+M08,外场注水门型展架,800,1600,8,加厚PVC展架画面,四角打金属扣眼,2,CMYK,M08_design.png,300
+M09,会场议程易拉宝,800,1800,8,哑面PP合成纸,覆哑膜+装铝合金底座,4,CMYK,M09_design.png,300
+M10,主会场嘉宾签到墙,1600,900,10,黑底加厚无网喷绘布,四周折边打扣眼,1,CMYK,M10_design.png,300

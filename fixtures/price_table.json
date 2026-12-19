@@ -1,0 +1,74 @@
+[
+  {
+    "material_code": "MAT-01",
+    "material": "桁架+黑底加厚喷绘布",
+    "unit": "㎡",
+    "unit_price": 135.0
+  },
+  {
+    "material_code": "MAT-02",
+    "material": "5mm高密KT板UV直喷+包边",
+    "unit": "㎡",
+    "unit_price": 85.0
+  },
+  {
+    "material_code": "MAT-03",
+    "material": "8mm雪弗板精雕异形",
+    "unit": "㎡",
+    "unit_price": 160.0
+  },
+  {
+    "material_code": "MAT-04",
+    "material": "加厚铝合金易拉宝(80×200cm)",
+    "unit": "套",
+    "unit_price": 180.0
+  },
+  {
+    "material_code": "MAT-05",
+    "material": "注水门型展架+PVC画面(80×180cm)",
+    "unit": "套",
+    "unit_price": 240.0
+  },
+  {
+    "material_code": "MAT-06",
+    "material": "双面旗帜布道旗+碳纤杆",
+    "unit": "套",
+    "unit_price": 165.0
+  },
+  {
+    "material_code": "MAT-07",
+    "material": "防滑磨砂地贴覆冷裱膜",
+    "unit": "㎡",
+    "unit_price": 75.0
+  },
+  {
+    "material_code": "MAT-08",
+    "material": "300g白卡纸覆哑膜台卡",
+    "unit": "件",
+    "unit_price": 12.0
+  },
+  {
+    "material_code": "MAT-09",
+    "material": "5mm雪弗板手举牌UV彩印",
+    "unit": "件",
+    "unit_price": 38.0
+  },
+  {
+    "material_code": "MAT-10",
+    "material": "250g特种纸对折邀请函",
+    "unit": "件",
+    "unit_price": 8.5
+  },
+  {
+    "material_code": "MAT-11",
+    "material": "A2铜版纸高清海报",
+    "unit": "张",
+    "unit_price": 28.0
+  },
+  {
+    "material_code": "MAT-12",
+    "material": "木质拉网展台围挡包边",
+    "unit": "延米",
+    "unit_price": 320.0
+  }
+]
